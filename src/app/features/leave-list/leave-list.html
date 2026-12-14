@@ -1,0 +1,15 @@
+<h2>Leave Request</h2>
+<table>
+    <tr>
+        <th>Employee</th>
+        <th>Reason</th>
+        <th>Status</th>
+    </tr>
+    @for(leave of leave();track leave.id){
+        <tr>
+            <td>{{leave.employee}}</td>
+            <td>{{leave.reason}}</td>
+            <td>{{leave.status}}</td>
+        </tr>
+    }
+</table>

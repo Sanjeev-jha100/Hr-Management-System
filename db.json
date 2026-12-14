@@ -1,0 +1,55 @@
+{
+  "employees": [
+    {
+      "name": "sanjeev",
+      "email": "sjha12188@gmail.com",
+      "role": "Developer",
+      "department": "Ithfity",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "vijay",
+      "email": "vj1213@gmail.com",
+      "role": "tester",
+      "department": "It"
+    },
+    {
+      "name": "Ram",
+      "email": "hvv@gmail.com",
+      "role": "ibjkl",
+      "department": "row",
+      "id": "UcGq1M6cRZw"
+    },
+    {
+      "name": "Raju",
+      "email": "raju@gmail.com",
+      "role": "dev",
+      "department": "cse",
+      "id": "6cV1kpGUAH4"
+    },
+    {
+      "name": "dfyghkjl",
+      "email": "sjha12188@gmail.com",
+      "role": "ghjkl",
+      "department": "kjhghj",
+      "id": "ToMVgHarGC8"
+    }
+  ],
+  "Leaves": [
+    {
+      "id": "1",
+      "employee": "sanjeev",
+      "reason": "Medical",
+      "status": "Approved",
+      "gender": "male"
+    },
+    {
+      "id": "2",
+      "employee": "sanjeev1",
+      "reason": "personal",
+      "status": "pending"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
